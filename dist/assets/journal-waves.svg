@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="30" viewBox="0 0 60 30">
+  <g fill="none" stroke="#000" stroke-width="1.4">
+    <path d="M0 0H60M0 15Q30-15 60 15M6 15Q30-6 54 15M12 15Q30 1 48 15M18 15Q30 8 42 15"/>
+    <path d="M-30 30Q0 0 30 30Q60 0 90 30M-24 30Q0 9 24 30M-18 30Q0 16 18 30M-12 30Q0 23 12 30M36 30Q60 9 84 30M42 30Q60 16 78 30M48 30Q60 23 72 30"/>
+  </g>
+</svg>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#243f43">
+  <title>Monthly updates — Aditusan</title>
+  <meta name="description" content="Monthly updates on camera sharing, Bluetooth controls, multiplayer games and engineering tools from Aditusan.">
+  <link rel="canonical" href="https://aditusan.dev/journal.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./journal.css">
+  <script>document.documentElement.classList.replace('no-js','js');try{const choice=localStorage.getItem('aditusan-appearance');document.documentElement.dataset.appearance=choice==='day'||choice==='night'?choice:matchMedia('(prefers-color-scheme: dark)').matches?'night':'day';}catch{document.documentElement.dataset.appearance=matchMedia('(prefers-color-scheme: dark)').matches?'night':'day';}</script>
+  <script defer src="./appearance.js"></script>
+  <script defer src="./subpages.js"></script>
+  <script defer src="./journal.js"></script>
+</head>
+<body id="top" class="journal">
+  <a class="skip-link" href="#entries">Skip to monthly entries</a>
+  <header class="site-header">
+    <div class="motion-bar">
+      <label class="season-picker" for="site-season">Season <span class="season-select-wrap"><select id="site-season" aria-describedby="season-context"><option value="auto">Auto</option><option value="spring">Spring</option><option value="summer">Summer</option><option value="autumn">Autumn</option><option value="winter">Winter</option></select></span></label>
+      <div class="appearance-switch" role="group" aria-label="Day and night"><button type="button" data-appearance-choice="auto" aria-pressed="true" title="Follow the browser light or dark setting">Auto</button><button type="button" data-appearance-choice="day" aria-pressed="false">Day</button><button type="button" data-appearance-choice="night" aria-pressed="false">Night</button></div>
+      <label class="motion-label" for="reduce-motion">Reduce motion <input id="reduce-motion" type="checkbox"></label>
+    </div>
+    <p class="sr-only" id="season-context" role="status" aria-live="polite"></p>
+    <p class="sr-only" id="appearance-context" role="status" aria-live="polite"></p>
+    <a class="corner-brand" href="./index.html#home" aria-label="Aditusan home"><span class="corner-word">aditusan<span>.dev</span></span><span class="corner-caption">THE INDEPENDENT STUDIO</span></a>
+    <nav class="nav-ribbon" aria-label="Main navigation">
+      <a href="./index.html#home">Home</a>
+      <a href="./index.html#projects">Projects</a>
+      <a href="./index.html#commercial">Commercial</a>
+      <a href="./index.html#mechanical">Mechanical</a>
+      <a href="./index.html#maker">The maker</a>
+      <a href="./journal.html" aria-current="page">Journal</a>
+      <a class="nav-github" href="https://github.com/Sentinel-Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+    <span class="corner-seal" aria-hidden="true">日<br>誌</span>
+  </header>
+  <main>
+    <section class="shrine" aria-labelledby="journal-title">
+      <div class="journal-heading">
+        <div class="journal-kicker">
+          <svg viewBox="0 0 44 40" aria-hidden="true" fill="currentColor"><path d="M1 2Q22 7 43 2L40 7Q22 11 4 7ZM5 9H39V12H5ZM2 17H42V20H2ZM10 11H15L13 37H7ZM29 11H34L37 37H31ZM20 12H24V18H20Z"/></svg>
+          <span class="eyebrow">ADITUSAN JOURNAL</span>
+        </div>
+        <h1 id="journal-title">Monthly updates</h1>
+      </div>
+      <div class="water-garden">
+        <div class="sky" aria-hidden="true">
+          <span class="sun"></span>
+          <svg viewBox="0 0 480 180" fill="currentColor">
+            <path d="M5 100h109q12 0 12-6t-12-6H77q-13 0-13-6t13-6h76q11 0 11-6t-11-6h-39q-12 0-12-5t12-5h102q15 0 15 6t-15 6h-18q-10 0-10 5t10 5h54q15 0 15 6t-15 6h-83q-10 0-10 6t10 6h36q16 0 16 5T205 110H5Q-4 105 5 100Z"/>
+            <path d="M325 48h93q8 0 8 5t-8 5h-17q-8 0-8 4t8 4h65q13 0 13 5t-13 5H362q-11 0-11-5t11-5h8q8 0 8-4t-8-4h-45q-12 0-12-5t12-5Z"/>
+          </svg>
+          <div class="weather"></div>
+        </div>
+        <div class="basin">
+        <img src="./assets/temizuya.webp" alt="A shrine handwashing basin with bamboo ladles and a stone lantern" width="1024" height="640">
+        <span class="ripples" aria-hidden="true"></span>
+        <svg class="stream" viewBox="0 0 1024 640" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="stream-light" gradientUnits="userSpaceOnUse" x1="582" y1="178" x2="582" y2="314">
+              <stop stop-color="#f5ffff"/><stop offset=".32" stop-color="#7fc1d5"/>
+              <stop offset=".7" stop-color="#d6f6fd"/><stop offset="1" stop-color="#91d8eb"/>
+            </linearGradient>
+            <path id="water-course" d="M600 179 Q581 185 577 218 T570 311" pathLength="100"/>
+          </defs>
+          <path fill="url(#stream-light)" stroke="#24647b" stroke-width="1.4" opacity=".9"
+            d="M612 174 Q589 186 585 210 Q578 247 576 312 L564 312 Q568 235 572 209 Q575 178 612 174Z"/>
+          <g fill="none" stroke-linecap="round">
+            <use href="#water-course" stroke="#326b8b" stroke-width="5" opacity=".64" transform="translate(-3 0)"/>
+            <use href="#water-course" class="current" stroke="#fff" stroke-width="6" stroke-dasharray="16 21 7 13 23 20"/>
+            <use href="#water-course" class="current glint" stroke="#f5ffff" stroke-width="3.8" transform="translate(5 0)" stroke-dasharray="6 27 14 13 9 31"/>
+            <path d="M547 310 Q566 317 595 310" stroke-width="4" stroke="#eaffff"/>
+            <ellipse cx="570" cy="312" rx="35" ry="8" stroke="#d4faff" stroke-width="3"/>
+          </g>
+          <g fill="#f4ffff">
+            <ellipse cx="570" cy="311" rx="13" ry="5"/>
+            <circle class="splash" cx="564" cy="310" r="4.2"/>
+            <circle class="splash right" cx="575" cy="310" r="4"/>
+            <circle class="splash near" cx="568" cy="310" r="3.3"/>
+          </g>
+        </svg>
+        <span class="lantern" aria-hidden="true"></span>
+        <button class="water" type="button" aria-label="Make a ripple in the handwashing basin" title="Touch the water" hidden></button>
+        </div>
+      </div>
+    </section>
+
+    <div id="entries">
+      <nav class="months" aria-label="Monthly archive">
+        <span class="eyebrow">ARCHIVE</span>
+        <div class="month-links">
+          <a href="#december-2026">December 2026</a>
+          <a href="#november-2026">November 2026</a>
+          <a href="#october-2026">October 2026</a>
+          <a href="#september-2026">September 2026</a>
+          <a href="#august-2026">August 2026</a>
+        </div>
+      </nav>
+
+      <article class="entry" id="december-2026" aria-labelledby="december-2026-title">
+        <img class="guardian tanuki" src="./assets/tanuki.webp" width="350" height="497" alt="Tanuki-san, a smiling stone guardian holding a scroll">
+        <header class="entry-heading">
+          <h2 id="december-2026-title"><time datetime="2026-12">December <span>2026</span></time></h2>
+        </header>
+        <div class="entry-text">
+          <p>A Bluetooth discovery issue in <a href="./index.html#game-controller">Device Controller</a> was fixed, so the phone could find the PC again. In a separate test between two Android phones, pressing Home on one phone brought up the other phone’s home screen. Recent Apps opened its app switcher.</p>
+          <p>On Windows, players can assign keyboard keys to gamepad buttons and stick directions, then save a profile for each game. On Android, the mapping screen now lists only the controls on the selected layout. Each row shows what pressing that button will send, whether it’s a gamepad action or a keystroke.</p>
+          <p>New Android and Windows test builds of <a href="./index.html#phonecam-link">PhoneCam Link</a> appeared under the name Madoflux. The camera controls and settings were split between two tabs, with light and dark themes on both platforms.</p>
+          <p>In a recording test, the PC captured video from the phone’s camera along with audio. On playback, the sound and picture stayed in sync with no noticeable delay.</p>
+        </div>
+        <div class="tide" aria-hidden="true"></div>
+        <img class="guardian kitsune" src="./assets/kitsune.webp" width="337" height="520" alt="Kitsune-san, a stone fox in a vermilion bib">
+      </article>
+
+      <article class="entry" id="november-2026" aria-labelledby="november-2026-title">
+        <img class="guardian tanuki" src="./assets/tanuki.webp" width="350" height="497" alt="Tanuki-san, a smiling stone guardian holding a scroll">
+        <header class="entry-heading">
+          <h2 id="november-2026-title"><time datetime="2026-11">November <span>2026</span></time></h2>
+        </header>
+        <div class="entry-text">
+          <p>November brought all four seasons to the <a href="./index.html#home">homepage</a>. The view across the lake now changes throughout the year, and each season has its own night scene. The tree below the lake changes too. In spring, petals drift off the branches. In winter, snow piles up until a gust of wind shakes it loose.</p>
+          <p>The <a href="./index.html#mechanical">engineering tools</a> section grew from two calculators to four. The Water Saturation Converter and Fluid Properties Calculator joined the Psychrometrics Calculator and ADI Solver.</p>
+          <p>On the Galaxy S24 Ultra, <a href="./index.html#phonecam-link">PhoneCam Link</a> reached 4K at 60 frames per second on all four rear cameras and the front camera. A later build dropped the ultra-wide camera back to 30 fps. A follow-up fix restored 60 fps on that lens.</p>
+          <p>Early connection tests for the <a href="./index.html#multiplayer-game">multiplayer game</a> worked when the second phone scanned a QR code, but joining without one timed out. By the next round of tests, the two phones could connect over Wi-Fi Direct either way.</p>
+          <p>The game also gained Google sign-in and player profiles. By the end of the month, returning players could close the app and open it again without having to pick their Google account each time.</p>
+        </div>
+        <div class="tide" aria-hidden="true"></div>
+        <img class="guardian kitsune" src="./assets/kitsune.webp" width="337" height="520" alt="Kitsune-san, a stone fox in a vermilion bib">
+      </article>
+
+      <article class="entry" id="october-2026" aria-labelledby="october-2026-title">
+        <img class="guardian tanuki" src="./assets/tanuki.webp" width="350" height="497" alt="Tanuki-san, a smiling stone guardian holding a scroll">
+        <header class="entry-heading">
+          <h2 id="october-2026-title"><time datetime="2026-10">October <span>2026</span></time></h2>
+        </header>
+        <div class="entry-text">
+          <p>On the Galaxy S24 Ultra, the main camera reached 120 frames per second at Full HD and 60 at 4K. The ultra-wide camera seemed to reach 120 fps too, until a closer look at the picture revealed a much narrower view. The phone had switched back to the main lens.</p>
+          <p>To keep the original framing, <a href="./index.html#phonecam-link">PhoneCam Link</a> fell back to 60 fps on the ultra-wide lens. The tests confirmed that wider view at Full HD. Capture at 4K and 120 fps remained unverified.</p>
+          <p>Switching from Wi-Fi to a USB cable did little to sharpen the picture. Both connections were carrying video at about 6 megabits per second. In later tests, the stream reached about 50 megabits per second.</p>
+          <p>The problem opening the camera to scan the PC’s Wi-Fi Direct code was traced to Google’s QR scanner and has since been fixed.</p>
+          <p>A separate issue showed up after a second scan. The camera could still be running on the phone while the PC received no video. The app now reopens the connection and tries to resume the stream without restarting the camera.</p>
+        </div>
+        <div class="tide" aria-hidden="true"></div>
+        <img class="guardian kitsune" src="./assets/kitsune.webp" width="337" height="520" alt="Kitsune-san, a stone fox in a vermilion bib">
+      </article>
+
+      <article class="entry" id="september-2026" aria-labelledby="september-2026-title">
+        <img class="guardian tanuki" src="./assets/tanuki.webp" width="350" height="497" alt="Tanuki-san, a smiling stone guardian holding a scroll">
+        <header class="entry-heading">
+          <h2 id="september-2026-title"><time datetime="2026-09">September <span>2026</span></time></h2>
+        </header>
+        <div class="entry-text">
+          <p>September’s Windows build of <a href="./index.html#phonecam-link">PhoneCam Link</a> could keep two phones connected to the same PC while only one was sending video.</p>
+          <p>Both phones appeared in the device list, including the idle one. Once the camera service was running on the phone, the feed could be selected from the PC without pairing the devices again.</p>
+          <p>The first version of the <a href="https://phonecamlink.aditusan.dev/" target="_blank" rel="noopener noreferrer">project website</a> also took shape this month. The setup guide covered local Wi-Fi, USB debugging and Wi-Fi Direct. A slider on the homepage let visitors compare two views of the same scene.</p>
+        </div>
+        <div class="tide" aria-hidden="true"></div>
+        <img class="guardian kitsune" src="./assets/kitsune.webp" width="337" height="520" alt="Kitsune-san, a stone fox in a vermilion bib">
+      </article>
+
+      <article class="entry" id="august-2026" aria-labelledby="august-2026-title">
+        <img class="guardian tanuki" src="./assets/tanuki.webp" width="350" height="497" alt="Tanuki-san, a smiling stone guardian holding a scroll">
+        <header class="entry-heading">
+          <h2 id="august-2026-title"><time datetime="2026-08">August <span>2026</span></time></h2>
+        </header>
+        <div class="entry-text">
+          <p>The first plans for <a href="./index.html#screen-casting">screen casting</a> outlined three ways to use a phone from a PC. Everyday screen sharing and gaming would have separate modes, with a third for browsing files.</p>
+          <p>One of the first working versions of <a href="./index.html#phonecam-link">PhoneCam Link</a> sent video from an Android phone to a Windows PC over a USB cable. It used Android’s debugging connection, and the Windows camera output was fixed at 1080p and 30 frames per second.</p>
+          <p>The CPU decoded the first video streams. By the end of August, the same feed also worked with the Intel and NVIDIA graphics hardware on the test laptop. Automatic selection worked too, with the CPU available as a fallback.</p>
+          <p>An experimental USB Accessory mode was removed after it caused Windows to crash. The original USB debugging connection stayed available, and the Windows app gained the option to start a Wi-Fi Direct group and display a QR code for the phone to scan.</p>
+        </div>
+        <div class="tide" aria-hidden="true"></div>
+        <img class="guardian kitsune" src="./assets/kitsune.webp" width="337" height="520" alt="Kitsune-san, a stone fox in a vermilion bib">
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="footer-brand" href="./index.html" aria-label="Aditusan home">aditusan<span>.dev</span></a><p>A small studio.<br>A wide-open world.</p><a class="footer-top-link" href="#top">Back to the beginning</a></div><div class="footer-bottom"><span>© <span id="copyright-year">2026</span> Aditya Varma</span><span>Thoughtfully made. Always evolving.</span><nav class="footer-links" aria-label="Footer links"><a href="https://github.com/Sentinel-Android" target="_blank" rel="noopener noreferrer">GitHub</a><a href="./index.html">Home</a><a href="./privacy.html">Privacy notice</a></nav></div></footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M43 4C61 3 77 20 75 38L78 42L74 47C73 64 58 77 41 75L35 78L29 74C12 71 2 57 5 40L2 34L7 29C10 13 25 3 40 6Z" fill="#fcfbf4"/><path d="M23 10C6 20 2 42 10 57C19 76 43 80 61 67M64 13C78 26 78 46 68 62" fill="none" stroke="#fffef9" stroke-width="3.5" stroke-linecap="round"/><path d="M23 14C39 5 62 11 69 29M13 49C17 65 35 73 51 67" fill="none" stroke="#7c9189" stroke-width=".9" opacity=".5"/><path d="M14 55L25 43L23 49L40 25L56 45L55 38L68 55L58 51L62 58L48 49L49 54L40 44L29 55L31 48L18 58L21 51Z" fill="#294c50"/><path d="M40 25L32 37L38 34L41 38L45 35L50 40Z" fill="#fcfbf4"/></svg><span>TOP</span></a>
+
+
+
+</body>
+</html>

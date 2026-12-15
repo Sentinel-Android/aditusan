@@ -253,3 +253,24 @@ html.reduce-motion{scroll-behavior:auto}html.reduce-motion *,html.reduce-motion 
     justify-content: center;
   }
 }
+
+/* Keep the seven links within the paper ribbon at narrow widths. */
+@media (min-width: 1001px) and (max-width: 1100px) { .corner-brand { display: none; } }
+@media (max-width: 790px) {
+  .nav-ribbon { width: min(100%, 610px); gap: 0; padding: .65rem .45rem; }
+  .nav-ribbon a { font-size: .82rem; padding-inline: .45rem; }
+  .nav-ribbon .nav-github { padding-inline: .8rem; margin-left: .2rem; }
+}
+@media (max-width: 600px) {
+  :root { --nav-offset: 164px; }
+  .nav-ribbon { display: flex; flex-wrap: wrap; width: min(100%, 440px); max-width: 100%; padding: .35rem .15rem .45rem; }
+  .nav-ribbon a { text-align: center; padding: .57rem .1rem .44rem; font-size: clamp(.71rem, 3.5vw, .92rem); }
+  .nav-ribbon a:nth-child(1) { width: 17%; }
+  .nav-ribbon a:nth-child(2) { width: 23%; }
+  .nav-ribbon a:nth-child(3) { width: 31%; }
+  .nav-ribbon a:nth-child(4) { width: 29%; }
+  .nav-ribbon a:nth-child(n+5) { width: 27%; margin: 0; }
+  .nav-ribbon a::before { inset: 0 2px; }
+  .nav-ribbon .nav-github { padding-inline: .15rem; }
+  .nav-ribbon .nav-github::before { inset: -2px 4px; }
+}
