@@ -6,12 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#243f43">
   <title>アディトゥさん.dev — Aditusan | A curious collection of projects</title>
-  <meta name="description" content="The independent studio of Aditya Varma. Explore PhoneCam Link, screen casting, multiplayer games, controller experiments, and mechanical tools.">
+  <meta name="description" content="Explore TakaCam, KoiBeam, KujiraEcho, RakkoDock and KumaKeys for Android and Windows, plus games and engineering tools by Aditya Varma.">
   <link rel="canonical" href="https://aditusan.dev/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aditusan">
   <meta property="og:title" content="アディトゥさん.dev — A world of ideas">
-  <meta property="og:description" content="Software, play, and design. A curious collection of things being built by Aditya Varma.">
+  <meta property="og:description" content="Explore five Android and Windows projects from Aditusan, along with games, civic software and engineering tools.">
   <meta property="og:url" content="https://aditusan.dev/">
   <meta property="og:image" content="https://aditusan.dev/assets/social-preview.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -86,24 +86,127 @@
 
     <section class="projects paper-section section-observed" id="projects" aria-labelledby="projects-title">
       <div class="section-heading reveal"><p class="eyebrow">THE DIGITAL EXPEDITIONS</p><h2 id="projects-title">Ideas out in the wild.</h2><p>Useful little connections. New ways to play.<br>A collection of software projects, each on its own journey.</p></div>
-      <div class="project-filters reveal" role="group" aria-label="Filter software projects"><button type="button" data-filter="all" aria-pressed="true">All projects <span>5</span></button><button type="button" data-filter="connection" aria-pressed="false">Connection <span>2</span></button><button type="button" data-filter="play" aria-pressed="false">Play <span>2</span></button><button type="button" data-filter="impact" aria-pressed="false">Everyday impact <span>1</span></button></div>
+      <div class="project-filters reveal" role="group" aria-label="Filter software projects">
+        <button type="button" data-filter="all" aria-pressed="true" aria-controls="project-grid">All Projects <span></span></button>
+        <button type="button" data-filter="connectivity" aria-pressed="false" aria-controls="project-grid">Connectivity <span></span></button>
+        <button type="button" data-filter="play" aria-pressed="false" aria-controls="project-grid">Play <span></span></button>
+        <button type="button" data-filter="servers" aria-pressed="false" aria-controls="project-grid">Servers <span></span></button>
+        <button type="button" data-filter="impact" aria-pressed="false" aria-controls="project-grid">Everyday Impact <span></span></button>
+      </div>
       <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
       <div class="project-grid" id="project-grid">
-        <article class="project-card camera-card reveal" data-category="connection" id="phonecam-link">
-          <div class="card-art camera-art media-website"><img src="./assets/phonecam-website.webp" width="1348" height="936" loading="lazy" alt="PhoneCam Link website preview showing an Android phone and Windows laptop"></div>
-          <div class="card-copy"><div class="card-kicker"><span>CAMERA · ANDROID + WINDOWS</span><span class="project-status">In development</span></div><h3>PhoneCam Link</h3><p>The camera in your pocket.<br>A whole new place to use it.</p><div class="card-actions"><button class="ink-link" type="button" data-project="phonecam">Discover the project <span class="link-sun" aria-hidden="true">✦</span></button><a class="quiet-link" href="https://phonecamlink.aditusan.dev/" target="_blank" rel="noopener noreferrer">Visit website</a></div></div>
+        <article class="project-card app-card takacam-card reveal" data-category="connectivity" id="phonecam-link">
+          <a class="app-cover-link" id="takacam" href="https://takacam.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open the TakaCam website">
+            <span class="card-art app-cover" aria-hidden="true">
+              <span class="app-masthead"><img src="./assets/apps/takacam-logo.png" width="192" height="192" loading="lazy" alt="">TakaCam<span>takacam.aditusan.dev ↗</span></span>
+              <span class="app-headline">Small camera.<em>Bigger possibilities.</em></span>
+              <span class="app-stage">
+                <img class="camera-scene" src="./assets/apps/takacam-scene.webp" width="1400" height="933" alt="" loading="lazy">
+              </span>
+            </span>
+          </a>
+          <div class="card-copy">
+            <div class="card-kicker"><span>PHONE CAMERA</span><span class="project-status">In development</span></div>
+            <h3>TakaCam</h3>
+            <p>Use your Android camera for video calls, recordings and live streams on Windows 11.</p>
+            <div class="card-actions">
+              <button class="ink-link" type="button" data-project="takacam" aria-label="Discover the project, TakaCam">Discover the project <span class="link-sun" aria-hidden="true">✦</span></button>
+              <a class="quiet-link" href="https://takacam.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit website for TakaCam">Visit website</a>
+              <a class="quiet-link app-github" href="https://github.com/Sentinel-Android/TakaCam" target="_blank" rel="noopener noreferrer" aria-label="TakaCam on GitHub"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+            </div>
+          </div>
         </article>
-        <article class="project-card casting-card reveal" data-category="connection" id="screen-casting">
-          <div class="card-art casting-art"><span class="art-caption">BEYOND THE SMALL SCREEN</span><img src="./assets/casting.svg" width="700" height="480" loading="lazy" alt="Concept illustration of a phone screen extending onto a laptop"><span class="art-stamp" aria-hidden="true"><svg><use href="#icon-cast"/></svg></span></div>
-          <div class="card-copy"><div class="card-kicker"><span>SCREEN CASTING</span><span class="project-status">In the studio</span></div><h3>A bigger canvas.</h3><p>A screen casting application.<br>Small screen, meet big possibilities.</p><div class="card-actions"><button class="ink-link" type="button" data-project="casting">Open the field notes <span class="link-sun" aria-hidden="true">✦</span></button></div></div>
+        <article class="project-card app-card koibeam-card reveal" data-category="connectivity" id="screen-casting">
+          <a class="app-cover-link" id="koibeam" href="https://koibeam.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open the KoiBeam website">
+            <span class="card-art app-cover" aria-hidden="true">
+              <span class="app-masthead"><img src="./assets/apps/koibeam-logo.png" width="192" height="192" loading="lazy" alt="">KoiBeam<span>koibeam.aditusan.dev ↗</span></span>
+              <span class="app-headline">Your PC.<em>In your hands.</em></span>
+              <span class="app-stage">
+                <span class="app-laptop"><img src="./assets/apps/koibeam-scene.webp" alt="" loading="lazy"></span>
+              <span class="app-phone"><img src="./assets/apps/koibeam-scene.webp" alt="" loading="lazy"></span>
+              </span>
+            </span>
+          </a>
+          <div class="card-copy">
+            <div class="card-kicker"><span>SCREEN CASTING</span><span class="project-status">Interface preview</span></div>
+            <h3>KoiBeam</h3>
+            <p>Explore the plans for casting a Windows desktop, playing PC games and browsing files on Android.</p>
+            <div class="card-actions">
+              <button class="ink-link" type="button" data-project="koibeam" aria-label="Discover the project, KoiBeam">Discover the project <span class="link-sun" aria-hidden="true">✦</span></button>
+              <a class="quiet-link" href="https://koibeam.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit website for KoiBeam">Visit website</a>
+              <a class="quiet-link app-github" href="https://github.com/Sentinel-Android/KoiBeam" target="_blank" rel="noopener noreferrer" aria-label="KoiBeam on GitHub"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card app-card kujiraecho-card reveal" data-category="connectivity" id="kujiraecho">
+          <a class="app-cover-link" href="https://kujiraecho.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open the KujiraEcho website">
+            <span class="card-art app-cover" aria-hidden="true">
+              <span class="app-masthead"><img src="./assets/apps/kujiraecho-logo.png" width="192" height="192" loading="lazy" alt="">KujiraEcho<span>kujiraecho.aditusan.dev ↗</span></span>
+              <span class="app-headline">One song.<em>More speakers.</em></span>
+              <span class="app-stage">
+                <span class="app-laptop"><img src="./assets/apps/kujiraecho-windows.webp" alt="" loading="lazy"></span>
+              <span class="app-phone"><img src="./assets/apps/kujiraecho-android.webp" alt="" loading="lazy"></span>
+              </span>
+            </span>
+          </a>
+          <div class="card-copy">
+            <div class="card-kicker"><span>BLUETOOTH AUDIO</span><span class="project-status">In development</span></div>
+            <h3>KujiraEcho</h3>
+            <p>Play phone audio through your PC or share it with a group of phones and PCs over Bluetooth.</p>
+            <div class="card-actions">
+              <button class="ink-link" type="button" data-project="kujiraecho" aria-label="Discover the project, KujiraEcho">Discover the project <span class="link-sun" aria-hidden="true">✦</span></button>
+              <a class="quiet-link" href="https://kujiraecho.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit website for KujiraEcho">Visit website</a>
+              <a class="quiet-link app-github" href="https://github.com/Sentinel-Android/KujiraEcho" target="_blank" rel="noopener noreferrer" aria-label="KujiraEcho on GitHub"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card app-card kumakeys-card reveal" data-category="connectivity play" id="game-controller">
+          <a class="app-cover-link" id="kumakeys" href="https://kumakeys.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open the KumaKeys website">
+            <span class="card-art app-cover" aria-hidden="true">
+              <span class="app-masthead"><img src="./assets/apps/kumakeys-logo.png" width="192" height="192" loading="lazy" alt="">KumaKeys<span>kumakeys.aditusan.dev ↗</span></span>
+              <span class="app-headline">Tap to type.<em>Switch to play.</em></span>
+              <span class="app-stage">
+                <span class="app-laptop"><img src="./assets/apps/kumakeys-windows.webp" alt="" loading="lazy"></span>
+              <span class="app-phone"><img src="./assets/apps/kumakeys-android.webp" alt="" loading="lazy"></span>
+              </span>
+            </span>
+          </a>
+          <div class="card-copy">
+            <div class="card-kicker"><span>KEYBOARD &amp; GAMEPAD</span><span class="project-status">In development</span></div>
+            <h3>KumaKeys</h3>
+            <p>Turn a phone or PC into a Bluetooth keyboard or gamepad. Save a layout for each game.</p>
+            <div class="card-actions">
+              <button class="ink-link" type="button" data-project="kumakeys" aria-label="Discover the project, KumaKeys">Discover the project <span class="link-sun" aria-hidden="true">✦</span></button>
+              <a class="quiet-link" href="https://kumakeys.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit website for KumaKeys">Visit website</a>
+              <a class="quiet-link app-github" href="https://github.com/Sentinel-Android/KumaKeys" target="_blank" rel="noopener noreferrer" aria-label="KumaKeys on GitHub"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+            </div>
+          </div>
         </article>
         <article class="project-card multiplayer-card reveal" data-category="play" id="multiplayer-game">
           <div class="card-art multiplayer-art"><span class="art-caption">GOOD GAMES. REAL CONNECTIONS.</span><img src="./assets/multiplayer.svg" width="700" height="480" loading="lazy" alt="Concept illustration of two players meeting across a game arena"><span class="art-stamp" aria-hidden="true"><svg><use href="#icon-play"/></svg></span></div>
           <div class="card-copy"><div class="card-kicker"><span>LOCAL MULTIPLAYER · ANDROID</span><span class="project-status">In development</span></div><h3>Rivals in game.<br>Friends in real life.</h3><p>A multiplayer game built around<br>the people right next to you.</p><div class="card-actions"><button class="ink-link" type="button" data-project="multiplayer">Enter the project <span class="link-sun" aria-hidden="true">✦</span></button></div></div>
         </article>
-        <article class="project-card controller-card reveal" data-category="play" id="game-controller">
-          <div class="card-art controller-art"><span class="art-caption">PLAY, ON YOUR OWN TERMS</span><img src="./assets/controller.svg" width="700" height="480" loading="lazy" alt="Concept illustration of a mobile game controller with buttons and analog sticks"><span class="art-stamp" aria-hidden="true"><svg><use href="#icon-controller"/></svg></span></div>
-          <div class="card-copy"><div class="card-kicker"><span>GAME CONTROLLER APPLICATION</span><span class="project-status">Early exploration</span></div><h3>A different kind<br>of control.</h3><p>An exploration of how the device<br>in your hand can become part of play.</p><div class="card-actions"><button class="ink-link" type="button" data-project="controller">See what's taking shape <span class="link-sun" aria-hidden="true">✦</span></button></div></div>
+        <article class="project-card app-card rakkodock-card reveal" data-category="servers" id="rakkodock">
+          <a class="app-cover-link" href="https://rakkodock.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open the RakkoDock website">
+            <span class="card-art app-cover" aria-hidden="true">
+              <span class="app-masthead"><img src="./assets/apps/rakkodock-logo.png" width="192" height="192" loading="lazy" alt="">RakkoDock<span>rakkodock.aditusan.dev ↗</span></span>
+              <span class="app-headline">Your folders.<em>Within reach.</em></span>
+              <span class="app-stage">
+                <span class="app-laptop"><img src="./assets/apps/rakkodock-windows.webp" alt="" loading="lazy"></span>
+              <span class="app-phone"><img src="./assets/apps/rakkodock-android.webp" alt="" loading="lazy"></span>
+              </span>
+            </span>
+          </a>
+          <div class="card-copy">
+            <div class="card-kicker"><span>WEB &amp; FTP SERVER</span><span class="project-status">In development</span></div>
+            <h3>RakkoDock</h3>
+            <p>Share selected folders from your phone or PC. Open them in a browser or an FTP client.</p>
+            <div class="card-actions">
+              <button class="ink-link" type="button" data-project="rakkodock" aria-label="Discover the project, RakkoDock">Discover the project <span class="link-sun" aria-hidden="true">✦</span></button>
+              <a class="quiet-link" href="https://rakkodock.aditusan.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit website for RakkoDock">Visit website</a>
+              <a class="quiet-link app-github" href="https://github.com/Sentinel-Android/RakkoDock" target="_blank" rel="noopener noreferrer" aria-label="RakkoDock on GitHub"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+            </div>
+          </div>
         </article>
         <article class="project-card cleanindia-card reveal" data-category="impact" id="clean-india-go"><div class="card-art cleanindia-art"><span class="art-caption">SMALL ACTIONS. SHARED PLACES.</span><img src="./assets/cleanindia.svg" width="700" height="480" loading="lazy" alt="Concept illustration of a greener neighbourhood with a location pin"><span class="art-stamp" aria-hidden="true"><svg><use href="#icon-leaf"/></svg></span></div><div class="card-copy"><div class="card-kicker"><span>CIVIC TECH · COMMUNITY</span><span class="project-status">In development</span></div><h3>Clean India Go</h3><p>A little local action.<br>A cleaner place for everyone.</p><div class="card-actions"><button class="ink-link" type="button" data-project="cleanindia">Meet the project <span class="link-sun" aria-hidden="true">✦</span></button><a class="quiet-link" href="https://github.com/Sentinel-Android/CleanIndiaGo" target="_blank" rel="noopener noreferrer">View source</a></div></div></article>
       </div>

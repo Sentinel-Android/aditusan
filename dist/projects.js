@@ -1,21 +1,144 @@
 /* Edit project copy and destinations here. No build step is required. */
 window.ADITUSAN_PROJECTS = Object.freeze({
-  phonecam: {
-    title: 'PhoneCam Link', kicker: 'CAMERA · ANDROID + WINDOWS', status: 'In development',
-    lede: 'The camera in your pocket. A whole new place to use it.',
-    description: 'PhoneCam Link connects an Android phone camera to a Windows PC, opening up another way to use the camera you already have.',
-    notes: ['Connect over a local Wi-Fi network, USB ADB, or Wi-Fi Direct.', 'Explore phone camera choices and a desktop companion built for the connection.', 'Find the project overview and setup information on the dedicated website.'],
-    image: 'phonecam-website.webp', imageKind: 'website', imageAlt: 'PhoneCam Link website preview', color: '#f5f6fa',
-    links: [{ label: 'Visit PhoneCam Link', href: 'https://phonecamlink.aditusan.dev/', primary: true }],
-    disclaimer: 'An actively developed project. Device support and available features can vary.'
+  takacam: {
+    title: "TakaCam",
+    kicker: "PHONE CAMERA · ANDROID + WINDOWS",
+    status: "In development",
+    lede: "Your phone can sit where a laptop camera can’t.",
+    description: "Point your phone at a sketch on your desk or a project on your workbench. TakaCam sends the picture to your PC so you can frame the shot from Windows.",
+    notes: [
+      "Connect over local Wi-Fi, Wi-Fi Direct or USB with ADB.",
+      "Switch lenses and adjust focus from your phone or PC.",
+      "Select the camera feed in your meeting or recording app."
+    ],
+    image: "apps/takacam-windows.webp",
+    imageKind: "app",
+    imageAlt: "TakaCam on Windows with connection options and camera controls",
+    color: "#d6e7f8",
+    links: [
+      {
+        "label": "Visit TakaCam",
+        "href": "https://takacam.aditusan.dev/",
+        "primary": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Sentinel-Android/TakaCam"
+      }
+    ],
+    disclaimer: "Available lenses, resolutions and frame rates depend on your phone."
   },
-  casting: {
-    title: 'Screen Casting', kicker: 'CONNECTION · A BIGGER CANVAS', status: 'In the studio',
-    lede: 'Small screen, meet big possibilities.',
-    description: 'A screen casting project exploring the connection between a phone and a PC. A place to work on screen sharing, responsive interaction, and the details that make connected devices feel natural.',
-    notes: ['A separate project from PhoneCam Link, focused on the screen itself.', 'Connection behaviour, streaming quality, and the everyday experience are part of the exploration.', 'A dedicated project page will be added here as the work takes shape.'],
-    image: 'casting.svg', color: '#e5c7a4', links: [],
-    disclaimer: 'Work in progress. The illustration is a concept, and a public download is not linked yet.'
+  koibeam: {
+    title: "KoiBeam",
+    kicker: "SCREEN CASTING · ANDROID + WINDOWS",
+    status: "Interface preview",
+    lede: "What if you could take one window with you?",
+    description: "KoiBeam is designed to let you open a PC session on your phone. The first preview lets you explore the interface and switch between light and dark themes.",
+    notes: [
+      "Casting will share one window or the whole desktop.",
+      "Gaming will keep the game running on your PC and send controls back from your phone.",
+      "File Access will let you browse folders you choose on the PC."
+    ],
+    image: "apps/koibeam-windows.webp",
+    imageKind: "app",
+    imageAlt: "KoiBeam appearance settings in the Windows interface preview",
+    color: "#f4d9cf",
+    links: [
+      {
+        "label": "Visit KoiBeam",
+        "href": "https://koibeam.aditusan.dev/",
+        "primary": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Sentinel-Android/KoiBeam"
+      }
+    ],
+    disclaimer: "Casting, gameplay and file transfers are planned features. The current build previews the interface."
+  },
+  kujiraecho: {
+    title: "KujiraEcho",
+    kicker: "BLUETOOTH AUDIO · ANDROID + WINDOWS",
+    status: "In development",
+    lede: "Let your phone choose the music and your PC play it.",
+    description: "KujiraEcho turns a compatible Windows PC into a Bluetooth speaker. For more than one listener, start a group in the app and choose which devices should play the audio.",
+    notes: [
+      "Pair from your phone’s Bluetooth settings for PC speaker mode.",
+      "Host or join an audio group on Android or Windows.",
+      "Switch between senders to change volume or control playback in a group."
+    ],
+    image: "apps/kujiraecho-windows.webp",
+    imageKind: "app",
+    imageAlt: "KujiraEcho Bluetooth speaker and device controls on Windows",
+    color: "#c7e8e7",
+    links: [
+      {
+        "label": "Visit KujiraEcho",
+        "href": "https://kujiraecho.aditusan.dev/",
+        "primary": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Sentinel-Android/KujiraEcho"
+      }
+    ],
+    disclaimer: "Each receiver plays independently. Group playback can drift out of sync."
+  },
+  rakkodock: {
+    title: "RakkoDock",
+    kicker: "WEB & FTP SERVER · ANDROID + WINDOWS",
+    status: "In development",
+    lede: "Give a friend a place to drop their photos.",
+    description: "RakkoDock hosts selected folders on your Android phone or Windows PC. You can let friends add photos to one folder while keeping your finished album read only.",
+    notes: [
+      "Give each folder its own permissions and protect the server with a username and password.",
+      "Copy the web or FTP address and open it on another device.",
+      "For remote browser access, configure a tunnel, port forwarding or WebRTC."
+    ],
+    image: "apps/rakkodock-windows.webp",
+    imageKind: "app",
+    imageAlt: "RakkoDock shared locations and server settings on Windows",
+    color: "#e0d6fa",
+    links: [
+      {
+        "label": "Visit RakkoDock",
+        "href": "https://rakkodock.aditusan.dev/",
+        "primary": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Sentinel-Android/RakkoDock"
+      }
+    ],
+    disclaimer: "Remote access depends on your network and server configuration."
+  },
+  kumakeys: {
+    title: "KumaKeys",
+    kicker: "KEYBOARD & GAMEPAD · ANDROID + WINDOWS",
+    status: "In development",
+    lede: "Type a message, then switch to your gamepad.",
+    description: "KumaKeys sends keyboard and gamepad input from Android or Windows. Pair from the Bluetooth settings of the device you want to control. It needs no companion app.",
+    notes: [
+      "Type, use shortcuts and send media keys.",
+      "Arrange touch controls on Android or map PC keys to gamepad buttons and stick directions.",
+      "Save profiles and test a layout before playing."
+    ],
+    image: "apps/kumakeys-windows.webp",
+    imageKind: "app",
+    imageAlt: "KumaKeys gamepad settings and connection options on Windows",
+    color: "#fae6bf",
+    links: [
+      {
+        "label": "Visit KumaKeys",
+        "href": "https://kumakeys.aditusan.dev/",
+        "primary": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Sentinel-Android/KumaKeys"
+      }
+    ],
+    disclaimer: "Bluetooth input support depends on the sending hardware, receiving device and game."
   },
   multiplayer: {
     title: 'Multiplayer Game', kicker: 'PLAY · REAL-WORLD CONNECTIONS', status: 'In development',
@@ -25,14 +148,6 @@ window.ADITUSAN_PROJECTS = Object.freeze({
     image: 'multiplayer.svg', color: '#274d50',
     links: [{ label: 'Explore the backend source', href: 'https://github.com/Sentinel-Android/multiplayer-backend', primary: true }],
     disclaimer: 'In development. This artwork represents the idea; it is not a screenshot of the game.'
-  },
-  controller: {
-    title: 'Game Controller', kicker: 'PLAY · A NEW WAY TO CONNECT', status: 'Early exploration',
-    lede: 'A different kind of control.',
-    description: 'An early exploration of a game controller application, and how the device in your hand could become a more personal part of play.',
-    notes: ['An idea being shaped in the studio.', 'Controls, supported devices, and the final experience are still being explored.', 'More details will live here when there is something ready to share.'],
-    image: 'controller.svg', color: '#a0b0bc', links: [],
-    disclaimer: 'Early concept. The controller illustration is conceptual; no public release is announced.'
   },
   cleanindia: {
     title: 'Clean India Go', kicker: 'CIVIC TECH · COMMUNITY', status: 'In development',

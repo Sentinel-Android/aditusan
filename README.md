@@ -4,7 +4,7 @@ An illustrated, ink-and-paper home for Aditya Varma's apps, interfaces, and conn
 
 ## Preview
 
-Open `Aditusan-Preview.html` for the self-contained version, or open `dist/index.html` with the complete `dist` folder present. Fonts, illustrations, and textures are local. No installation, API key, or backend is needed.
+Run `npm run offline` to create `Aditusan-Preview.html`. It includes the homepage, Journal, Privacy and 404 pages. All local images, fonts, styles and scripts are embedded. The preview skips ad requests and keeps navigation between pages working offline.
 
 For a local HTTP preview, use Node.js 22 or later:
 
@@ -29,9 +29,8 @@ Follow **SETUP.md**. The workflow at `.github/workflows/deploy.yml` validates an
 - A season selector with automatic seasonal selection and a remembered manual override.
 - **Auto / Day / Night** buttons. Auto follows the browser light/dark setting and reacts to changes; manual choices are remembered.
 - Rough paper image edges with a fine ink frame, and a brushed circular mountain button for returning to the top.
-- PhoneCam Link, Screen Casting, Multiplayer Game, Game Controller, and Clean India Go, with working filters and project dialogs.
-
-- A compact tools section near the footer, with actual website previews for Psychrometrics Calculator and ADI Solver.
+- Seven software projects with category filters and detail dialogs.
+- A compact tools section with previews of Psychrometrics Calculator, ADI Solver, Water Saturation Converter and Fluid Properties Calculator.
 - A **Commercial projects — Coming soon** section.
 - Responsive layouts, keyboard-accessible dialogs, local fonts, SEO metadata, custom domain file, sitemap, robots file, and a 404 page.
 
@@ -48,20 +47,24 @@ Follow **SETUP.md**. The workflow at `.github/workflows/deploy.yml` validates an
 | Illustrations and textures | `dist/assets/` |
 | Publishing automation | `.github/workflows/deploy.yml` |
 
-PhoneCam Link uses a capture of its existing website. The previous Screen Casting, Multiplayer Game, Game Controller, and Clean India Go artwork is restored unchanged; those images remain concept illustrations. The small web tools section uses captures of the actual calculator websites. Development and concept statuses are explicit; no download links or capabilities are invented for unreleased projects. Commercial project details are intentionally undisclosed.
+The five app cards use the logos, artwork and screenshots in `dist/assets/apps/`. Keep each card’s website and GitHub links in `dist/index.html` in sync with its dialog in `dist/projects.js`. The three older anchors `#phonecam-link`, `#screen-casting` and `#game-controller` keep links from the Journal working. KoiBeam shows an interface preview and describes planned features separately.
 
-The original hero subtitle, lettering caption, decorative details, project copy, and maker presentation are restored. The maker paragraph keeps the device and game questions, ending with “Can a game bring people closer?” The two calculators stay in a compact section after The maker, near the footer.
+### Project filters
+
+| Filter | Projects | Category value |
+| --- | --- | --- |
+| Connectivity | TakaCam, KoiBeam, KujiraEcho, KumaKeys | `connectivity` |
+| Play | KumaKeys, Multiplayer Game | `play` |
+| Servers | RakkoDock | `servers` |
+| Everyday Impact | Clean India Go | `impact` |
+
+Use one article per project in `dist/index.html`. Separate category values with spaces, as in `data-category="connectivity play"` on KumaKeys. The filter counts come from the articles, so All Projects counts each card once. When KoiBeam gaming ships, add `play` to the category list on the `screen-casting` article.
 
 ## Check and regenerate
 
 ```sh
-node --check dist/main.js
-node --check dist/projects.js
-node --check dist/appearance.js
-node --check dist/seasonal-tree.js
-node scripts/verify.mjs
-node scripts/test-appearance.mjs
-node scripts/offline.mjs
+npm run check
+npm run offline
 ```
 
 No `npm install` is necessary. The standalone preview is generated from the same website files; regenerate it after edits.
@@ -91,7 +94,7 @@ This addition needs no packages, backend, API key, or external asset requests. T
 
 ## Artwork and fonts
 
-The landscapes are original generated illustrations. The seasonal Fuji and lakeside-shrine images are preserved as the four matching backgrounds. The tree, project illustrations, textures, seals, and controls are original SVG assets. Website captures are sourced from the existing PhoneCam Link, Psychrometric Tools, and ADI Solver preview files. The design is inspired by the ink, paper, landscape presentation, and navigation of Pokémon Legends: Arceus; no game logos, characters, screenshots, music, or website code are included.
+The landscapes are original generated illustrations. The seasonal Fuji and lakeside-shrine images are preserved as the four matching backgrounds. The tree, project illustrations, textures, seals, and controls are original SVG assets. The app images come from the five Aditusan project sites. The calculator cards use previews of their respective websites. The design is inspired by the ink, paper, landscape presentation, and navigation of Pokémon Legends: Arceus; no game logos, characters, screenshots, music, or website code are included.
 
 Kalam, Manrope, Cormorant Garamond, and Yuji Boku use the SIL Open Font License. Their license texts are included in `dist/assets/fonts/`. Glyph outlines retain their original font licensing.
 
@@ -99,8 +102,8 @@ Kalam, Manrope, Cormorant Garamond, and Yuji Boku use the SIL Open Font License.
 
 Every deployment runs `scripts/generate-sitemap.mjs` before validation and uploading `dist/` to GitHub Pages. The generator scans real HTML pages, reads the site origin from `dist/CNAME`, honours canonical URLs, and writes `dist/sitemap.xml`. It ensures `dist/robots.txt` references the sitemap while preserving existing directives. No additional packages or services are needed.
 
-New local HTML pages are included on the next deployment; removed pages disappear. Error pages, preview/QA files, redirect pages, pages marked noindex, and external canonicals are excluded. Section anchors and project dialogs are parts of the homepage, so this single-page site currently has one sitemap URL. Other project websites keep their own sitemaps.
+New local HTML pages are included on the next deployment; removed pages disappear. Error pages, preview/QA files, redirect pages, pages marked noindex, and external canonicals are excluded. The sitemap lists the homepage, Journal and Privacy. Section anchors and project dialogs are part of the homepage. Other project websites keep their own sitemaps.
 
-Run `npm run sitemap` to regenerate locally. `npm run check` also regenerates it and tests page discovery and exclusions. Upload the updated `.github/workflows/deploy.yml`, `scripts/`, and `package.json` along with the site files to activate this in your repository.
+Run `npm run sitemap` to regenerate locally. `npm run check` also regenerates it and tests page discovery and exclusions.
 
 Submit `https://aditusan.dev/sitemap.xml` once in Search Console. Its URL remains the same when the contents regenerate. The workflow publishes the generated files directly; it does not create extra commits in the repository.

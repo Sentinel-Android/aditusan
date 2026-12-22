@@ -122,20 +122,26 @@
     document.querySelectorAll('.reveal').forEach((item) => item.classList.add('in-view'));
   }
 
-  const projectCards = [...document.querySelectorAll('.project-card')];
-  const filters = [...document.querySelectorAll('[data-filter]')];
   const projectGrid = document.querySelector('#project-grid');
+  const projectCards = [...projectGrid.querySelectorAll('.project-card')];
+  const filters = [...document.querySelectorAll('[data-filter]')];
   const filterStatus = document.querySelector('#filter-status');
   filters.forEach((button) => {
+    const filter = button.dataset.filter;
+    // One card can belong to several space-separated categories.
+    const matches = new Set(projectCards.filter((card) =>
+      filter === 'all' || card.dataset.category.split(/\s+/).includes(filter)
+    ));
+    const count = matches.size;
+    button.querySelector('span').textContent = count;
+
     button.addEventListener('click', () => {
-      const filter = button.dataset.filter;
       filters.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
       projectGrid.classList.toggle('is-filtered', filter !== 'all');
-      let count = 0;
+      projectGrid.classList.toggle('is-single', count === 1);
       projectCards.forEach((card) => {
-        const visible = filter === 'all' || card.dataset.category === filter;
-        card.hidden = !visible;
-        if (visible) { count += 1; card.classList.add('in-view'); }
+        card.hidden = !matches.has(card);
+        if (!card.hidden) card.classList.add('in-view');
       });
       filterStatus.textContent = `${count} ${count === 1 ? 'project' : 'projects'} shown.`;
     });
@@ -180,8 +186,8 @@
     image.src = window.ADITUSAN_ASSET_URLS?.[project.image] || `./assets/${project.image}`;
     image.alt = project.imageAlt || '';
     art.dataset.imageKind = project.imageKind || 'illustration';
-    image.width = project.imageKind === 'website' ? 1348 : 700;
-    image.height = project.imageKind === 'website' ? 936 : 480;
+    const dimensions = { app: [1680, 1380], website: [1348, 936] };
+    [image.width, image.height] = dimensions[project.imageKind] || [700, 480];
     art.style.backgroundColor = project.color;
     art.replaceChildren(image);
     dialog.showModal();
